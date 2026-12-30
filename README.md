@@ -10,7 +10,7 @@ Je to jeden súbor pre Windows 10/11 (64-bit), netreba nič inštalovať. Pri pr
 
 ## Čo vie
 
-- otvoriť PDF (aj chránené heslom), listovať, približovať (Ctrl + koliesko)
+- otvoriť PDF (aj chránené heslom), listovať, približovať (Ctrl + koliesko); **úvodná obrazovka** s naposledy otvorenými súbormi
 - strany v paneli vľavo: presúvanie ťahaním, otáčanie, duplikovanie, mazanie, prázdna strana,
   vloženie iného PDF (aj pretiahnutím do panela), uloženie vybraných strán ako nové PDF, rozdelenie na jednotlivé strany
 - **upraviť pôvodný text**: nástroj *Upraviť text*, klik na riadok v PDF a prepísanie; písmo, veľkosť a farba sa
@@ -24,7 +24,10 @@ Je to jeden súbor pre Windows 10/11 (64-bit), netreba nič inštalovať. Pri pr
   podčiarknuť alebo prečiarknuť
 - **skeny**: text v naskenovaných stranách sa rozpozná automaticky (rozpoznávanie textu vo Windows, slovenčina);
   potom sa dá označiť, kopírovať aj prepísať nástrojom Upraviť text a uložené PDF je prehľadávateľné
-- **skenovanie** priamo zo skenera (cez Windows aj ovládač výrobcu TWAIN) a **PDF z obrázkov a fotiek**
+- **skenovanie** priamo zo skenera (cez Windows aj ovládač výrobcu TWAIN)
+- **PDF z obrázkov a fotiek**: stačí ich otvoriť alebo pretiahnuť do okna; viac obrázkov sa pred vytvorením dá zoradiť
+- **spojenie viacerých PDF** (aj s obrázkami) do jedného, v poradí, ktoré si nastavíte
+- **ukladanie, záloha a tlač na pozadí** – aj pri veľkom skene sa dá pracovať ďalej
 - **hľadanie** (Ctrl+F) bez ohľadu na diakritiku, **zmenšenie PDF** na e-mail, **pečiatky** s dátumom
 - **číslovanie strán, hlavička, päta, vodoznak**, uloženie strán ako obrázky, klikateľné odkazy, **obsah (záložky)**
 - **obnova po páde** a **automatická aktualizácia** z GitHubu (Pomoc → Skontrolovať aktualizácie)
