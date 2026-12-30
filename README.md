@@ -37,6 +37,8 @@ Je to jeden súbor pre Windows 10/11 (64-bit), netreba nič inštalovať. Pri pr
 - **karty** pre viac otvorených PDF naraz; PDF otvorené z Prieskumníka sa otvorí ako nová karta v bežiacom okne
 - **orezanie strán** (ťahom myši, orezanie bielych okrajov, rovnaké orezanie ďalších strán)
 - **poznámky** (komentáre), ktoré vidí aj Acrobat či Edge; karta *Poznámky* so zoznamom
+- **meranie na výkresoch** podľa mierky (1:100…) alebo podľa známej kóty: dĺžka, trasa cez viac bodov, plocha a obvod;
+  body sa prichytia na konce čiar, mierka sa uloží do PDF a pri ďalšom otvorení sa načíta
 - **elektronický podpis** certifikátom z Windows (eID karta s eID klientom, iná čipová karta) alebo zo súboru .pfx –
   formát PAdES; pri otvorení editor overí, či sa podpísaný dokument nezmenil
 - **viac podpisov na jednom dokumente**: ďalší podpis sa pridá k doterajším a tie zostanú platné; editor rozlíši, či po podpise
@@ -54,6 +56,8 @@ Je to jeden súbor pre Windows 10/11 (64-bit), netreba nič inštalovať. Pri pr
   písma typu OpenType/CFF (.otf) a písma, ktorých licencia nepovoľuje vkladanie do PDF, sa neponúkajú
 - presne prepísať text v skene: starý text sa prekryje farbou papiera a nový sa napíše podobným písmom;
   pri pečiatkach, rukopise a drobnom písme sa rozpoznávanie môže pomýliť
+- pri meraní: v naskenovanom výkrese sa body neprichytávajú (čiary sú len obrázok) a z PDF chráneného heslom sa uložená
+  mierka nenačíta, treba ju nastaviť znova
 
 ## Licencia a použité knižnice
 
