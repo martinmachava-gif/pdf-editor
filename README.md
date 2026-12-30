@@ -17,7 +17,9 @@ Je to jeden súbor pre Windows 10/11 (64-bit), netreba nič inštalovať. Pri pr
 - **upraviť pôvodný text**: nástroj *Upraviť text*, klik na riadok v PDF a prepísanie; písmo, veľkosť a farba sa
   nastavia podľa pôvodného, starý text sa pri uložení z PDF odstráni (ak sa to na strane nedá bezpečne, len sa prekryje)
 - pridať text s diakritikou v ľubovoľnom písme nainštalovanom vo Windows (veľkosť, farba, tučné, kurzíva), pero, zvýrazňovač, obdĺžnik, čiaru, šípku
-- biele zakrytie (prekryje obsah) a začiernenie (pri uložení obsah naozaj odstráni – strana sa uloží ako obrázok)
+- biele zakrytie (prekryje obsah) a **začiernenie** (pri uložení obsah naozaj odstráni – strana sa uloží ako obrázok
+  a začiernený text zmizne aj zo záložiek, vlastností dokumentu, formulára a skrytých údajov)
+- **začiernenie všetkých výskytov** mena alebo čísla v celom dokumente naraz (Ctrl+F → *Začierniť všetky*)
 - obrázok (pečiatka, logo) a podpis (nakreslený myšou alebo z obrázka, dá sa zapamätať)
 - **zamknutie heslom**: Súbor → Zabezpečenie – heslo na otvorenie (šifrovanie AES-256) a obmedzenia tlače, úprav
   a kopírovania; súbor, ktorý už heslo mal, si ho pri uložení ponechá
@@ -56,6 +58,7 @@ Je to jeden súbor pre Windows 10/11 (64-bit), netreba nič inštalovať. Pri pr
   písma typu OpenType/CFF (.otf) a písma, ktorých licencia nepovoľuje vkladanie do PDF, sa neponúkajú
 - presne prepísať text v skene: starý text sa prekryje farbou papiera a nový sa napíše podobným písmom;
   pri pečiatkach, rukopise a drobnom písme sa rozpoznávanie môže pomýliť
+- začierniť samo iné tvary hľadaného slova (Novák – Nováka) a text, ktorý je v PDF len ako obrázok alebo krivky
 - pri meraní: v naskenovanom výkrese sa body neprichytávajú (čiary sú len obrázok) a z PDF chráneného heslom sa uložená
   mierka nenačíta, treba ju nastaviť znova
 
