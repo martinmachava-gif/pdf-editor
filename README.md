@@ -1,7 +1,8 @@
 # PDF editor
 
 Program pre Windows na úpravu PDF súborov. Beží lokálne, súbory nikam neodosiela
-(kvôli licencii sa raz za týždeň spojí s licenčným serverom – posiela len kód počítača, licenčný kľúč a verziu).
+(kvôli licencii sa raz za týždeň spojí s licenčným serverom – posiela len kód počítača, licenčný kľúč a verziu;
+pri časovej pečiatke, ak si ju zapnete, pošle jej serveru len odtlačok podpisu).
 
 **Stiahnutie:** [PdfEditor.exe z poslednej verzie](https://github.com/martinmachava-gif/pdf-editor/releases/latest/download/PdfEditor.exe)
 (všetky verzie sú v časti [Releases](https://github.com/martinmachava-gif/pdf-editor/releases)).
@@ -38,6 +39,9 @@ Je to jeden súbor pre Windows 10/11 (64-bit), netreba nič inštalovať. Pri pr
 - **poznámky** (komentáre), ktoré vidí aj Acrobat či Edge; karta *Poznámky* so zoznamom
 - **elektronický podpis** certifikátom z Windows (eID karta s eID klientom, iná čipová karta) alebo zo súboru .pfx –
   formát PAdES; pri otvorení editor overí, či sa podpísaný dokument nezmenil
+- **viac podpisov na jednom dokumente**: ďalší podpis sa pridá k doterajším a tie zostanú platné; editor rozlíši, či po podpise
+  pribudli len ďalšie podpisy, alebo sa dokument zmenil
+- **časová pečiatka** podpisu (nepovinná, RFC 3161) z verejného servera alebo od vlastného poskytovateľa
 - Späť / Znova, kopírovanie objektov medzi stranami (Ctrl+C / Ctrl+V), tlač
 - Pomoc → *Otvárať PDF súbory týmto editorom* pridá editor do ponuky „Otvoriť pomocou“
 - **licencia**: 14 dní zadarmo plná verzia, potom s licenčným kľúčom (Pomoc → Licencia);
